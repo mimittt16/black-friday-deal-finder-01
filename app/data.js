@@ -300,5 +300,6 @@ export const deals = [
     url: "https://www.costco.com/CatalogSearch?dept=All&keyword=Dyson+Airwrap+i.d.",
     checked: "2026-11-28T13:16:00Z",
     source: "Costco Guides, Costco Black Friday 2026",
+    note: "Costco membership required in store; the online price may include a non-member surcharge.",
   },
 ];
