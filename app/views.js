@@ -97,6 +97,7 @@ export function deal(d) {
     <dt>Read in</dt><dd>${escape(d.source)}</dd>
   </dl>
   <p><a class="button" href="${escape(d.url)}" rel="noopener">Find it at ${escape(d.store)}</a></p>
+  ${d.note ? `<p class="note">${escape(d.note)}</p>` : ''}
   <p class="note">Prices can change fast on Black Friday. The link goes to the store — check the price there before you buy.</p>
 </article>`;
 }
